@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Ayan Cooling Solutions</string>
+    <string name="support_phone_number">+923001234567</string>
+    <string name="ai_placeholder_notice">Sample responses shown — live AI support requires Firebase.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_estimator">Pricing Estimator</string>
+    <string name="nav_transformations">Transformations</string>
+    <string name="nav_marketplace">Marketplace</string>
+    <string name="nav_testimonials">Testimonials</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_admin">Admin Center</string>
+    <string name="nav_website">Website</string>
+    <string name="cta_book_now">Book Now</string>
+</resources>

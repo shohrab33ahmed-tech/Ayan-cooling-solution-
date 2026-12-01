@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayan Cooling Solutions | AC, Refrigerator &amp; Water Dispenser Services</title>
+  <meta name="description" content="Certified engineering teams delivering rapid cooling diagnostics, gas charging, AC installation, refrigerator care, and refurbished appliances across Karachi." />
+  <style>
+    :root {
+      --primary: #0f52ba;
+      --primary-dark: #0a3d8f;
+      --secondary: #0d9488;
+      --accent: #00a4e4;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: rgba(15, 23, 42, 0.1);
+      --shadow: 0 10px 30px rgba(15, 82, 186, 0.08);
+    }
+
+    body.dark {
+      --bg: #0a192f;
+      --surface: #112240;
+      --surface-alt: #172a46;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.12);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.88);
+      border-bottom: 1px solid var(--border);
+    }
+
+    body.dark header {
+      background: rgba(10, 25, 47, 0.9);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    body.dark .brand {
+      color: #ffffff;
+    }
+
+    .brand-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: #ffffff;
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 40px;
+      background:
+        radial-gradient(circle at 10% 10%, rgba(15, 82, 186, 0.14), transparent 45%),
+        radial-gradient(circle at 90% 80%, rgba(13, 148, 136, 0.12), transparent 45%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pill {
+      display: inline-block;
+      background: rgba(15, 82, 186, 0.12);
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    body.dark .pill {
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+      font-weight: 900;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      margin-bottom: 22px;
+      max-width: 600px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 16px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      text-align: center;
+    }
+
+    .stat-box {
+      background: var(--surface-alt);
+      border-radius: 14px;
+      padding: 14px 8px;
+    }
+
+    .stat-val {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+
+    body.dark .stat-val {
+      color: #38bdf8;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      margin-bottom: 22px;
+    }
+
+    .section-head h2 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(13, 148, 136, 0.14);
+      color: var(--secondary);
+    }
+
+    .price {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+
+    body.dark .price {
+      color: #38bdf8;
+    }
+
+    .muted {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    /* Estimator & Forms */
+    .estimator-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 820px) {
+      .estimator-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .field label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.92rem;
+    }
+
+    .estimate-result {
+      background: linear-gradient(135deg, var(--primary), #1e3f66);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .estimate-amount {
+      font-size: 2rem;
+      font-weight: 900;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 540px;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    /* Filter Chips */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      align-items: center;
+    }
+
+    .chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Zones */
+    .zones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .zone-pill {
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(15, 82, 186, 0.1);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    body.dark .zone-pill {
+      background: rgba(56, 189, 248, 0.14);
+      color: #38bdf8;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 500px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-radius: 20px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 42px;
+      margin-top: 30px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">❄</span>
+        <span>Ayan Cooling Solutions</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#estimator">Estimator</a>
+        <a href="#offers">Offers</a>
+        <a href="#marketplace">Marketplace</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="currencyBtn" class="btn btn-outline" type="button">PKR</button>
+        <button id="themeBtn" class="btn btn-outline" type="button" aria-label="Toggle Dark Mode">☾</button>
+        <button class="btn btn-primary" type="button" onclick="openBookingModal()">Book Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">KARACHI HVAC &amp; HOME APPLIANCE CARE</span>
+          <h1>Professional AC, Refrigerator &amp; Water Dispenser Services</h1>
+          <p>
+            Certified engineering teams delivering rapid cooling diagnostics, genuine refrigerant gas charging,
+            split installation, and guaranteed repairs across Karachi.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" type="button" onclick="openBookingModal()">Schedule Technician</button>
+            <a class="btn btn-whatsapp" href="https://wa.me/923001234567?text=Hello%20Ayan%20Cooling%20Solutions%2C%20I%20would%20like%20to%20book%20a%20service." target="_blank" rel="noopener">WhatsApp Dispatch</a>
+            <a class="btn btn-outline" href="tel:+923001234567">Call +92 300 1234567</a>
+          </div>
+        </div>
+        <div class="stats-card">
+          <div class="stats-row">
+            <div class="stat-box">
+              <div class="stat-val">12+</div>
+              <div class="stat-label">Years Exp</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">15 min</div>
+              <div class="stat-label">Response</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">4.9 ★</div>
+              <div class="stat-label">15k+ Jobs</div>
+            </div>
+          </div>
+          <div>
+            <strong>Karachi Rapid Dispatch Hubs</strong>
+            <p class="muted" style="margin-top:4px;">Active teams stationed across Clifton, DHA, PECHS, Gulshan-e-Iqbal, and North Nazimabad.</p>
+          </div>
+          <div class="zones">
+            <span class="zone-pill">Clifton</span>
+            <span class="zone-pill">DHA</span>
+            <span class="zone-pill">PECHS</span>
+            <span class="zone-pill">Gulshan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Core Services &amp; Transparent Rate Card</h2>
+          <p>Switch between PKR and USD in the header at any time.</p>
+        </div>
+        <div id="servicesGrid" class="grid-3" style="margin-bottom: 24px;"></div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Standard Unit</th>
+                <th>Inverter+ Unit</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="rateTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimator">
+      <div class="container">
+        <div class="section-head">
+          <h2>Dynamic Service Cost Estimator</h2>
+          <p>Calculate an instant price estimate before booking your visit.</p>
+        </div>
+        <div class="estimator-grid">
+          <div class="card">
+            <div class="field">
+              <label for="estAppliance">Appliance Type</label>
+              <select id="estAppliance" onchange="updateEstimate()">
+                <option value="AC">Split / Inverter AC</option>
+                <option value="Refrigerator">Refrigerator / Deep Freezer</option>
+                <option value="Water Dispenser">Water Dispenser</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="estService">Service Needed</label>
+              <select id="estService" onchange="updateEstimate()">
+                <option value="service">General Master Jet Wash / Tune-Up</option>
+                <option value="repair">Diagnostic &amp; Cooling Repair</option>
+                <option value="gas">Refrigerant Gas Refill (R32/R410A)</option>
+                <option value="install">Full Installation / Relocation</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="estTier">Technology Tier</label>
+              <select id="estTier" onchange="updateEstimate()">
+                <option value="standard">Standard Non-Inverter</option>
+                <option value="inverter">DC Inverter / Smart Unit</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="estUrgency">Priority</label>
+              <select id="estUrgency" onchange="updateEstimate()">
+                <option value="normal">Same-Day Standard Slot</option>
+                <option value="express">60-Min Emergency Express (+20%)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="estimate-result">
+            <div>
+              <span class="pill" style="background: rgba(255,255,255,0.18); color: #ffffff;">ESTIMATED COST RANGE</span>
+              <div id="estimateOutput" class="estimate-amount">Rs. 2,500 - Rs. 4,500</div>
+              <p style="opacity:0.88; font-size:0.9rem; margin-top:8px;">
+                Final invoice confirmed after physical pressure &amp; amp-draw inspection.
+              </p>
+            </div>
+            <button class="btn btn-whatsapp" type="button" onclick="bookFromEstimator()">Book This Estimate</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offers">
+      <div class="container">
+        <div class="section-head">
+          <h2>Seasonal Maintenance Offers</h2>
+          <p>Tap any offer to pre-apply its promo code in your booking request.</p>
+        </div>
+        <div id="offersGrid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <section id="marketplace">
+      <div class="container">
+        <div class="section-head">
+          <h2>Refurbished Appliances Marketplace</h2>
+          <p>Workshop-tested, cleaned, and backed by a 1-Year Local Warranty.</p>
+        </div>
+        <div class="filter-row">
+          <input id="marketSearch" type="search" placeholder="Search ACs, refrigerators, dispensers..." style="max-width:300px;" oninput="renderMarketplace()" />
+          <button class="chip active" onclick="setMarketCategory('All', this)">All</button>
+          <button class="chip" onclick="setMarketCategory('AC', this)">AC</button>
+          <button class="chip" onclick="setMarketCategory('Refrigerator', this)">Refrigerator</button>
+          <button class="chip" onclick="setMarketCategory('Water Dispenser', this)">Water Dispenser</button>
+        </div>
+        <div id="marketplaceGrid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container estimator-grid">
+        <div class="card">
+          <h2>Request a Callback or Commercial Quote</h2>
+          <p class="muted">Reach our Karachi dispatch desk directly for home or office AMC plans.</p>
+          <div class="field">
+            <label for="contactName">Your Name</label>
+            <input id="contactName" type="text" placeholder="e.g. Tariq Mahmood" />
+          </div>
+          <div class="field">
+            <label for="contactPhone">Phone Number</label>
+            <input id="contactPhone" type="tel" placeholder="e.g. 03001234567" />
+          </div>
+          <div class="field">
+            <label for="contactMsg">Message</label>
+            <textarea id="contactMsg" rows="3" placeholder="Tell us your appliance issue or AMC requirement..."></textarea>
+          </div>
+          <button class="btn btn-primary" type="button" onclick="sendContactWhatsApp()">Send via WhatsApp</button>
+        </div>
+
+        <div class="card" style="justify-content:center;">
+          <span class="card-tag">24/7 CUSTOMER CARE</span>
+          <h3>Direct Dispatch Desk</h3>
+          <p class="muted">Phone: <strong>+92 300 1234567</strong></p>
+          <p class="muted">Service Hours: <strong>Mon - Sun, 9:00 AM - 9:00 PM</strong></p>
+          <p class="muted">Coverage: <strong>Clifton, DHA, PECHS, Gulshan-e-Iqbal, North Nazimabad</strong></p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+            <a class="btn btn-whatsapp" href="https://wa.me/923001234567" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn btn-secondary" href="tel:+923001234567">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Ayan Cooling Solutions</strong> • Certified HVAC, Refrigerator &amp; Dispenser Specialists • Karachi, Pakistan
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">Book Service Appointment</h3>
+        <button class="btn btn-outline" type="button" onclick="closeBookingModal()">✕</button>
+      </div>
+      <div class="field">
+        <label for="bookName">Full Name</label>
+        <input id="bookName" type="text" placeholder="Your name" />
+      </div>
+      <div class="field">
+        <label for="bookPhone">Phone Number</label>
+        <input id="bookPhone" type="tel" placeholder="03001234567" />
+      </div>
+      <div class="field">
+        <label for="bookZone">Karachi Zone</label>
+        <select id="bookZone">
+          <option>Clifton</option>
+          <option>DHA</option>
+          <option>PECHS</option>
+          <option>Gulshan-e-Iqbal</option>
+          <option>North Nazimabad</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="bookAddress">Address</label>
+        <input id="bookAddress" type="text" placeholder="House / Flat / Street" />
+      </div>
+      <div class="field">
+        <label for="bookService">Service Type</label>
+        <select id="bookService"></select>
+      </div>
+      <div class="field">
+        <label for="bookPromo">Promo Code (Optional)</label>
+        <input id="bookPromo" type="text" placeholder="e.g. SUMMER20" />
+      </div>
+      <div class="field">
+        <label for="bookNotes">Issue Notes</label>
+        <textarea id="bookNotes" rows="2" placeholder="Describe the cooling issue..."></textarea>
+      </div>
+      <div style="display:flex; gap:10px; justify-content:flex-end;">
+        <button class="btn btn-outline" type="button" onclick="closeBookingModal()">Cancel</button>
+        <button class="btn btn-whatsapp" type="button" onclick="submitBookingWhatsApp()">Confirm via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const USD_RATE = 280;
+    const SUPPORT_PHONE_WA = "923001234567";
+    let isUsd = false;
+    let marketCategory = "All";
+
+    const services = [
+      {
+        title: "AC Repair & Diagnostics",
+        desc: "PCB board faults, compressor check, water leakage fix, and airflow restoration.",
+        min: 2000, max: 6500, std: 2500, inv: 4000,
+        tip: "Includes coil & drain inspection"
+      },
+      {
+        title: "AC Master Jet Service",
+        desc: "High-pressure indoor & outdoor chemical coil wash with cover protection.",
+        min: 2000, max: 3500, std: 2000, inv: 3000,
+        tip: "Boosts cooling up to 25%"
+      },
+      {
+        title: "Gas Charging (R32 / R410A)",
+        desc: "Vacuum leak testing and genuine refrigerant top-up with digital gauge verification.",
+        min: 5500, max: 9500, std: 5500, inv: 8500,
+        tip: "90-day leak warranty"
+      },
+      {
+        title: "AC Installation / Relocation",
+        desc: "Complete mounting, flaring, vacuuming, and copper pipe insulation.",
+        min: 3500, max: 7500, std: 3500, inv: 5000,
+        tip: "Copper piping charged per ft if extra"
+      },
+      {
+        title: "Refrigerator Repair",
+        desc: "Thermostat replacement, relay/overload fix, gas charging, and defrost care.",
+        min: 2500, max: 8500, std: 2500, inv: 4500,
+        tip: "Inverter & non-inverter models"
+      },
+      {
+        title: "Water Dispenser Repair",
+        desc: "Heating/cooling tank service, compressor repair, and tap valve replacement.",
+        min: 1500, max: 4500, std: 1500, inv: 2800,
+        tip: "Food-grade descaling available"
+      }
+    ];
+
+    const offers = [
+      { title: "Summer Prep 20% Off", desc: "20% discount on dual split AC jet wash packages.", code: "SUMMER20" },
+      { title: "Free Gas Check", desc: "Complimentary pressure & amp inspection with any AC repair.", code: "GASCHECK" },
+      { title: "Office AMC Bundle", desc: "Priority 24h dispatch & 2 seasonal tune-ups per unit.", code: "OFFICEAMC" }
+    ];
+
+    const marketplace = [
+      { title: "Samsung 1.5 Ton Inverter Split AC", category: "AC", condition: "Excellent", price: 98000, desc: "Low amp draw, cleaned coils, 1-Year compressor & service warranty." },
+      { title: "LG 16 Cu.Ft Double Door Fridge", category: "Refrigerator", condition: "Like New", price: 76000, desc: "Digital inverter cooling, tested seal gaskets, zero rust." },
+      { title: "BlueStar Hot & Cold Dispenser", category: "Water Dispenser", condition: "Refurbished", price: 24500, desc: "Descaled stainless tank, new compressor relay, fast chill." },
+      { title: "Gree 1.0 Ton DC Inverter AC", category: "AC", condition: "Good", price: 74000, desc: "Full indoor & outdoor service completed, genuine R410A charge." }
+    ];
+
+    function formatPrice(pkr) {
+      if (isUsd) {
+        return "$" + Math.round(pkr / USD_RATE).toLocaleString();
+      }
+      return "Rs. " + Math.round(pkr).toLocaleString();
+    }
+
+    function renderServices() {
+      const grid = document.getElementById("servicesGrid");
+      grid.innerHTML = services.map(s => `
+        <article class="card">
+          <span class="card-tag">${s.tip}</span>
+          <h3>${s.title}</h3>
+          <p class="muted">${s.desc}</p>
+          <div class="price">${formatPrice(s.min)} - ${formatPrice(s.max)}</div>
+          <button class="btn btn-primary" type="button" onclick="openBookingModal('${s.title}')">Book Service</button>
+        </article>
+      `).join("");
+
+      const tbody = document.getElementById("rateTableBody");
+      tbody.innerHTML = services.map(s => `
+        <tr>
+          <td><strong>${s.title}</strong></td>
+          <td>${formatPrice(s.std)}</td>
+          <td>${formatPrice(s.inv)}</td>
+          <td><button class="btn btn-outline" type="button" onclick="openBookingModal('${s.title}')">Select</button></td>
+        </tr>
+      `).join("");
+
+      const select = document.getElementById("bookService");
+      select.innerHTML = services.map(s => `<option value="${s.title}">${s.title}</option>`).join("");
+    }
+
+    function renderOffers() {
+      document.getElementById("offersGrid").innerHTML = offers.map(o => `
+        <article class="card">
+          <span class="card-tag">PROMO: ${o.code}</span>
+          <h3>${o.title}</h3>
+          <p class="muted">${o.desc}</p>
+          <button class="btn btn-secondary" type="button" onclick="openBookingModal('', '${o.code}')">Apply ${o.code}</button>
+        </article>
+      `).join("");
+    }
+
+    function setMarketCategory(cat, el) {
+      marketCategory = cat;
+      document.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
+      el.classList.add("active");
+      renderMarketplace();
+    }
+
+    function renderMarketplace() {
+      const q = (document.getElementById("marketSearch").value || "").toLowerCase();
+      const filtered = marketplace.filter(item => {
+        const matchCat = marketCategory === "All" || item.category === marketCategory;
+        const matchQuery = item.title.toLowerCase().includes(q) || item.desc.toLowerCase().includes(q);
+        return matchCat && matchQuery;
+      });
+      const grid = document.getElementById("marketplaceGrid");
+      if (!filtered.length) {
+        grid.innerHTML = `<p class="muted">No appliances match your filter.</p>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(item => `
+        <article class="card">
+          <span class="card-tag">${item.condition.toUpperCase()} • ${item.category}</span>
+          <h3>${item.title}</h3>
+          <p class="muted">${item.desc}</p>
+          <div class="price">${formatPrice(item.price)}</div>
+          <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+             href="https://wa.me/${SUPPORT_PHONE_WA}?text=${encodeURIComponent("Hi, I'm interested in " + item.title + " listed at " + formatPrice(item.price) + ".")}">
+            Inquire on WhatsApp
+          </a>
+        </article>
+      `).join("");
+    }
+
+    function updateEstimate() {
+      const app = document.getElementById("estAppliance").value;
+      const srv = document.getElementById("estService").value;
+      const tier = document.getElementById("estTier").value;
+      const urg = document.getElementById("estUrgency").value;
+
+      let baseMin = 2000;
+      let baseMax = 3800;
+      if (srv === "repair") { baseMin = 2500; baseMax = 6500; }
+      if (srv === "gas") { baseMin = 5500; baseMax = 9500; }
+      if (srv === "install") { baseMin = 3500; baseMax = 7500; }
+      if (app === "Water Dispenser") { baseMin *= 0.75; baseMax *= 0.75; }
+      if (tier === "inverter") { baseMin *= 1.25; baseMax *= 1.3; }
+      if (urg === "express") { baseMin *= 1.2; baseMax *= 1.2; }
+
+      document.getElementById("estimateOutput").textContent =
+        `${formatPrice(baseMin)} - ${formatPrice(baseMax)}`;
+    }
+
+    function bookFromEstimator() {
+      const app = document.getElementById("estAppliance").value;
+      const est = document.getElementById("estimateOutput").textContent;
+      openBookingModal();
+      document.getElementById("bookNotes").value = `Appliance: ${app} | Estimate: ${est}`;
+    }
+
+    function openBookingModal(serviceName = "", promoCode = "") {
+      if (serviceName) {
+        document.getElementById("bookService").value = serviceName;
+      }
+      if (promoCode) {
+        document.getElementById("bookPromo").value = promoCode;
+      }
+      document.getElementById("bookingModal").classList.add("open");
+    }
+
+    function closeBookingModal() {
+      document.getElementById("bookingModal").classList.remove("open");
+    }
+
+    function submitBookingWhatsApp() {
+      const name = document.getElementById("bookName").value.trim();
+      const phone = document.getElementById("bookPhone").value.trim();
+      const zone = document.getElementById("bookZone").value;
+      const address = document.getElementById("bookAddress").value.trim();
+      const service = document.getElementById("bookService").value;
+      const promo = document.getElementById("bookPromo").value.trim();
+      const notes = document.getElementById("bookNotes").value.trim();
+
+      if (!name || !phone || !address) {
+        alert("Please enter your name, phone number, and address.");
+        return;
+      }
+
+      const msg = [
+        "New Booking Request - Ayan Cooling Solutions",
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Zone: ${zone}`,
+        `Address: ${address}`,
+        `Service: ${service}`,
+        promo ? `Promo Code: ${promo}` : "",
+        notes ? `Notes: ${notes}` : ""
+      ].filter(Boolean).join("\n");
+
+      window.open(`https://wa.me/${SUPPORT_PHONE_WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+      closeBookingModal();
+    }
+
+    function sendContactWhatsApp() {
+      const name = document.getElementById("contactName").value.trim();
+      const phone = document.getElementById("contactPhone").value.trim();
+      const message = document.getElementById("contactMsg").value.trim();
+      if (!name || !phone || !message) {
+        alert("Please fill in your name, phone number, and message.");
+        return;
+      }
+      const msg = `Website Inquiry\nName: ${name}\nPhone: ${phone}\nMessage: ${message}`;
+      window.open(`https://wa.me/${SUPPORT_PHONE_WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    }
+
+    document.getElementById("currencyBtn").addEventListener("click", () => {
+      isUsd = !isUsd;
+      document.getElementById("currencyBtn").textContent = isUsd ? "USD" : "PKR";
+      renderServices();
+      renderMarketplace();
+      updateEstimate();
+    });
+
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? "☀" : "☾";
+    });
+
+    renderServices();
+    renderOffers();
+    renderMarketplace();
+    updateEstimate();
+  </script>
+</body>
+</html>

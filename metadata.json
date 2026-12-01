@@ -1,0 +1,8 @@
+{
+  "name": "Ayan Cooling Solutions",
+  "description": "Premium AC, Refrigerator, and Water Dispenser services, marketplace, dynamic cost estimator, and order tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
